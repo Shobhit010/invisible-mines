@@ -1,0 +1,6 @@
+{
+  "name": "Invisible Mines",
+  "description": "A high-stakes memory puzzle where mines disappear after 1 second. Trust your focus, remember the positions, and navigate the void.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
